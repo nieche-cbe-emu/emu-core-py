@@ -1069,6 +1069,7 @@ MGR = {
         0x020: ('VmutStrcmpUcs2', 'VMINT32 (const VMUINT16 *, const VMUINT16 *)'),
         0x024: ('VmutStricmpUcs2', 'VMINT32 (const VMUINT16 *, const VMUINT16 *)'),
         0x028: ('VmutStrncmpUcs2', 'VMINT32 (const VMUINT16 *, const VMUINT16 *, const VMUINT32)'),
+        0x02c: ('VmutExpandFormat', 'VMUINT16 *(VMUINT16 *, const char *, const char *)'),
     },
     'VmVideoManagerTag': {
         0x000: ('VmISPServiceOpen', 'void ()'),
